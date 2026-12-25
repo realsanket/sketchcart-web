@@ -12,7 +12,7 @@ import socket
 
 from flask import Flask
 
-VERSION = "1.0"  # the code's own version: it changes when the code changes
+VERSION = "1.1"
 
 app = Flask(__name__)
 
